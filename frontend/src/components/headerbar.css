@@ -1,0 +1,62 @@
+.header-bar {
+  margin-left: 260px;
+  padding: 22px 30px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:white;
+  border-bottom:1px solid #e5e8ef;
+  position:sticky;
+  top:0; z-index:50;
+  box-shadow:0 4px 16px rgba(0,0,0,.04);
+}
+
+/* Title */
+.page-title h2 {
+  margin:0;
+  font-size:1.45rem;
+  font-weight:700;
+  color:#0ea5e9;
+}
+
+.page-title p {
+  margin:2px 0 0;
+  color:#64748b;
+  font-size:.88rem;
+}
+
+/* Right Side Items */
+.header-right {
+  display:flex;
+  align-items:center;
+  gap:22px;
+}
+
+.notif {
+  font-size:1.25rem;
+  cursor:pointer;
+  padding:8px 10px;
+  border-radius:8px;
+  transition:.25s;
+}
+
+.notif:hover {
+  background:#e8f7ff;
+  color:#0ea5e9;
+}
+
+/* Avatar */
+.avatar {
+  width:38px;height:38px;
+  border-radius:50%;
+  background:#0ea5e9;
+  color:white;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-weight:700;
+  cursor:pointer;
+  transition:.25s;
+}
+
+.avatar:hover { transform:scale(1.07); }

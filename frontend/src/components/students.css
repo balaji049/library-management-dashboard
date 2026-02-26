@@ -1,0 +1,49 @@
+.student-container {
+  background:white;
+  padding:20px;
+  border-radius:14px;
+  border:1px solid #e2e8f0;
+  box-shadow:0 8px 20px rgba(0,0,0,.05);
+  margin-top:25px;
+}
+
+/* Search bar */
+.std-search {
+  width:100%;
+  padding:12px;
+  border-radius:10px;
+  border:1px solid #cfd9e5;
+  margin-bottom:18px;
+  font-size:.9rem;
+}
+
+/* Table */
+.std-table {
+  width:100%;
+  border-collapse:collapse;
+}
+
+.std-table th {
+  background:#eaf4ff;
+  color:#2563eb;
+  padding:10px;
+  text-align:left;
+}
+
+.std-table td {
+  padding:10px 14px;
+  border-bottom:1px solid #e6eff7;
+}
+
+/* 🔥 Borrowed Book Badge Colors */
+.borrow-tag {
+  padding:6px 14px;
+  border-radius:20px;
+  font-size:.78rem;
+  font-weight:600;
+}
+
+/* Status Colors */
+.borrow-tag.green { background:#BBF7D0; border:1px solid #22C55E; }
+.borrow-tag.yellow { background:#FDE68A; border:1px solid #FACC15; }
+.borrow-tag.red { background:#FBC4C4; border:1px solid #EF4444; }

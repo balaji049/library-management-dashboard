@@ -1,0 +1,304 @@
+/* ==========================================
+   THEME 1 – Snow White + Royal Blue Dashboard
+   Clean, responsive, slightly animated
+========================================== */
+
+:root {
+  --bg:#FDFEFE;
+  --card:#FFFFFF;
+  --border:#D9E7DF;
+  --text:#0F1A14;
+  --text-soft:#5F7569;
+  --accent:#10B981;      /* Emerald */
+  --accent-soft:#E6FFF5;
+  --shadow-soft:0 10px 25px rgba(16,185,129,.18);
+  --radius:14px;
+  --transition:.24s ease;
+}
+
+.main-container {
+  margin-left: 250px;    /* space for sidebar */
+  padding: 30px;
+}
+
+
+
+/* Global reset */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Text",
+    "Segoe UI", sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  animation: fadeInPage 0.5s ease-out;
+}
+
+/* ==========================================
+   NAVBAR
+========================================== */
+
+.navbar {
+  background: var(--card);
+  border-bottom: 1px solid var(--border);
+  box-shadow: 0 4px 12px rgba(148, 163, 184, 0.12);
+  padding: 14px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 20;
+}
+
+.navbar-title {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.badge {
+  background: var(--accent-soft);
+  color: var(--accent);
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  border: 1px solid rgba(37, 99, 235, 0.2);
+}
+
+/* ==========================================
+   LAYOUT
+========================================== */
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-container {
+  padding: 30px 8% 40px;
+}
+
+.section {
+  margin-bottom: 30px;
+}
+
+.section-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--text-soft);
+  margin-bottom: 14px;
+}
+
+/* ==========================================
+   STATS CARDS
+========================================== */
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 18px;
+}
+
+.card {
+  background: var(--card);
+  border-radius: var(--radius);
+  padding: 16px 18px;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-soft);
+  transition: var(--transition);
+  animation: cardIn 0.4s ease-out;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 30px rgba(148, 163, 184, 0.35);
+  border-color: rgba(37, 99, 235, 0.4);
+}
+
+.card-title {
+  font-size: 0.85rem;
+  color: var(--text-soft);
+  margin-bottom: 4px;
+}
+
+.card-value {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+/* ==========================================
+   GRID: CHART + DUE TABLE
+========================================== */
+
+.section-grid {
+  display: grid;
+  grid-template-columns: 2fr 1.25fr;
+  gap: 22px;
+}
+
+.section-item {
+  background: var(--card);
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-soft);
+  padding: 18px 18px 16px;
+  animation: fadeUp 0.4s ease-out;
+}
+
+/* Chart height control (react-chartjs-2) */
+.section-item canvas {
+  max-height: 260px;
+}
+
+/* ==========================================
+   TABLE (Due Soon + History)
+========================================== */
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.table thead {
+  background: var(--accent-soft);
+}
+
+.table th {
+  padding: 10px;
+  text-align: left;
+  color: var(--accent);
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  border-bottom: 1px solid #dbe3f4;
+}
+
+.table td {
+  padding: 10px;
+  border-bottom: 1px solid #e5e7eb;
+  color: var(--text-soft);
+}
+
+.table tbody tr:hover td {
+  background: #f1f5ff;
+  transition: background 0.2s ease;
+}
+
+/* ==========================================
+   SEARCH INPUT (BorrowHistory)
+========================================== */
+
+.search-input {
+  width: 100%;
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  font-size: 0.9rem;
+  margin-bottom: 10px;
+  transition: var(--transition);
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.2);
+  background: #ffffff;
+}
+
+/* ==========================================
+   LIST (if BorrowHistory uses <ul><li>)
+========================================== */
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 12px;
+}
+
+li {
+  background: var(--card);
+  border-radius: 10px;
+  padding: 10px 14px;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-soft);
+  font-size: 0.9rem;
+  margin-bottom: 8px;
+  transition: var(--transition);
+}
+
+li:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px rgba(148, 163, 184, 0.32);
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media (max-width: 1024px) {
+  .main-container {
+    padding: 24px 5% 34px;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    padding: 12px 5%;
+  }
+
+  .main-container {
+    padding: 18px 5% 30px;
+  }
+
+  .section-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ==========================================
+   ANIMATIONS
+========================================== */
+
+@keyframes fadeInPage {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes cardIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+

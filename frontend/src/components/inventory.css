@@ -1,0 +1,97 @@
+.inventory-container {
+  background:white;
+  padding:20px;
+  border-radius:14px;
+  border:1px solid #e2e8f0;
+  box-shadow:0 8px 20px rgba(0,0,0,.05);
+  margin-top:30px;
+}
+
+/* Top controls */
+.inv-controls {
+  display:flex;
+  gap:12px;
+  margin-bottom:14px;
+}
+
+.inv-search {
+  flex:1;
+  padding:10px;
+  border-radius:10px;
+  border:1px solid #cfd9e5;
+}
+
+.inv-select {
+  padding:10px;
+  border-radius:10px;
+  border:1px solid #cfd9e5;
+}
+
+/* Inventory table */
+.inv-table {
+  width:100%;
+  border-collapse:collapse;
+}
+
+.inv-table th {
+  background:#eaf4ff;
+  color:#2563eb;
+  padding:10px;
+  text-align:left;
+}
+
+.inv-table td {
+  padding:10px 14px;
+  border-bottom:1px solid #e6eff7;
+  vertical-align:middle;
+}
+
+/* ================================
+   🔥 Updated Badge Styles
+================================ */
+/* ================================
+   🌿 Harmonized Dashboard Badges
+   (Soft, Pastel, Modern UI)
+================================ */
+
+.tag {
+  display:inline-block;
+  padding:6px 14px;
+  font-size:.78rem;
+  font-weight:600;
+  border-radius:25px;
+  letter-spacing:.3px;
+  min-width:95px;
+  text-align:center;
+  transition:.25s ease;
+  animation:fadeZoom .4s ease;    /* smooth entry */
+  color:#0F172A;                 /* darker text for readability */
+}
+
+/* Pastel theme — Matching UI */
+.tag.green {  /* Available */
+  background:linear-gradient(135deg,#D9FCEB,#BBF7D0);
+  border:1px solid #86EFAC;
+}
+
+.tag.yellow { /* Low Stock */
+  background:linear-gradient(135deg,#FFF8DA,#FDE68A);
+  border:1px solid #FACC15;
+}
+
+.tag.red {    /* Out of Stock / Late */
+  background:linear-gradient(135deg,#FFE3E3,#FBC4C4);
+  border:1px solid #EF4444;
+}
+
+/* Hover — Soft Lift, Not Harsh */
+.tag:hover {
+  transform:translateY(-3px) scale(1.03);
+  box-shadow:0 6px 18px rgba(0,0,0,.14);
+}
+
+/* Badge intro animation */
+@keyframes fadeZoom {
+  from { opacity:0; transform:scale(.85);}
+  to   { opacity:1; transform:scale(1);}
+}
